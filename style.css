@@ -1,0 +1,97 @@
+/* ---------- Global Styles ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+/* ---------- News Container ---------- */
+.news-container {
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ---------- News Card ---------- */
+.news-card {
+    position: relative;
+    width: 90%;
+    max-width: 600px;
+    height: 70vh;
+    margin: 20px 0;
+    background-size: cover;
+    background-position: center;
+    border-radius: 14px;
+    overflow: hidden;
+    display: flex;
+    justify-content: flex-end;
+    flex-direction: column;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover {
+    transform: scale(1.02);
+}
+
+/* ---------- Dark Gradient Overlay ---------- */
+.overlay {
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(0,0,0,0.85), rgba(0,0,0,0.3));
+}
+
+/* ---------- Text Styles ---------- */
+.news-title {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.news-desc {
+    font-size: 0.95rem;
+    line-height: 1.4rem;
+    opacity: 0.9;
+    margin-bottom: 15px;
+}
+
+/* ---------- Read More Button ---------- */
+.read-more-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: #ff3c3c;
+    color: #fff;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.read-more-btn:hover {
+    background-color: #ff1a1a;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 600px) {
+    .news-card {
+        height: 60vh;
+    }
+
+    .news-title {
+        font-size: 1.2rem;
+    }
+
+    .news-desc {
+        font-size: 0.9rem;
+    }
+}
